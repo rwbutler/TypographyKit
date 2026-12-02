@@ -22,7 +22,7 @@ workflows:
         - distribution_method: $BITRISE_DISTRIBUTION_METHOD
         - automatic_code_signing: api-key
     - cache-push@2: {}
-    - deploy-to-bitrise-io@2: {}
+    - deploy-to-bitrise-io@3.0.0: {}
   primary:
     description: |
       The workflow only builds the project because the project scanner could not find any tests.
@@ -39,7 +39,7 @@ workflows:
         - scheme: $BITRISE_SCHEME
         - destination: platform=iOS Simulator,name=iPhone 16 Pro,OS=latest
     - cache-push@2: {}
-    - deploy-to-bitrise-io@2: {}
+    - deploy-to-bitrise-io@3.0.0: {}
 meta:
   bitrise.io:
     stack: osx-xcode-16.2.x
